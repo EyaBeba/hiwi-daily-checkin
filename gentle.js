@@ -6,7 +6,7 @@ const G = {
 const g=k=>G[lang==='am'?'am':'en'][k];
 const $g=id=>document.getElementById(id);
 if(!lsGet('ci-name') || ['Hiwi','Hiwiye'].includes(lsGet('ci-name'))) lsSet('ci-name','Hiwiye');
-document.title='Hiwiye · A little room for you';
+document.title='Mello · A little room for you';
 document.querySelector('meta[name="apple-mobile-web-app-title"]').content='Hiwiye';
 let currentNeed='';
 const needIds=['rest','space','listen','comfort','unsure'];

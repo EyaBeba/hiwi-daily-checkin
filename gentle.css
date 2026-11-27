@@ -146,3 +146,12 @@ body[data-tod=off]{background:radial-gradient(ellipse at 85% 0%,#ffd9e4,transpar
 .quiz .btn:disabled{opacity:.4}
 .offscreen{position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0}
 .lklabel{width:100%;font-size:12px;font-weight:700;color:var(--soft)}
+/* mood graph */
+.mgsvg{width:100%;height:auto;display:block;overflow:visible}
+.mggrid{stroke:var(--line);stroke-width:1}.mgemo{font-size:13px}.mgaxis{font-size:10px;fill:var(--soft);font-family:var(--sans)}
+.mgline{fill:none;stroke:var(--rose);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;opacity:.85}
+.mgdot{stroke:var(--card);stroke-width:2}.mgdot.sel{stroke:var(--ink)}.mghit{fill:transparent;cursor:pointer;outline:none}
+.mgper{fill:#c94a5a}.mgdetail{font-size:13px;text-align:center;min-height:20px;margin-top:4px}
+.mgweeks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.mgweek{background:var(--rose-soft);border-radius:14px;padding:10px 12px}
+.mgweek small{display:block;font-size:11px;color:var(--soft)}.mgweek b{font-size:15px}.mgtrend{font-size:14px;margin-top:10px}
+.mgkey{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;color:var(--soft);margin-top:2px}.mgkey i{width:8px;height:8px;border-radius:50%;background:#c94a5a;display:inline-block}

@@ -1,4 +1,4 @@
-# Hiwiye
+# Mello (Hiwiye's daily space)
 
 A gentle, bilingual daily space for Hiwiye. Her everyday name is **Hiwiye**;
 **Hiwiyeye** appears in comforting responses and at the first and fifth check-in
