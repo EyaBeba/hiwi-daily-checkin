@@ -136,7 +136,7 @@ async function renderLookRow(){
   const snap = mk('button','lookadd', '📷 Take a photo'); snap.type = 'button'; snap.onclick = () => camera.click();
   const pick = mk('button','lookadd', '🖼️ From gallery'); pick.type = 'button'; pick.onclick = () => picker.click();
   snap.setAttribute('aria-label', lk('add')+' with the camera'); pick.setAttribute('aria-label', lk('add')+' from your photos');
-  top.append(snap, pick);
+  const btns = mk('div','lkbtns'); btns.append(snap, pick); top.append(btns);
  }
  lookRow.append(top);
  const ago = fromKey(VIEW); ago.setMonth(ago.getMonth()-1); const old = looksOn(keyOf(ago));

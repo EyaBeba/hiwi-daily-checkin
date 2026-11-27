@@ -20,7 +20,7 @@ document.querySelector('.wrap').prepend(warning);
 
 const today=$g('today'), form=$g('form'), checkCard=form.parentElement;
 checkCard.classList.add('quick-card');
-const hero=document.createElement('div'); hero.className='arrival'; hero.innerHTML='<span class="arrival-mark" aria-hidden="true">✳</span><p class="eyebrow" data-g="eyebrow"></p><h2 data-g="title"></h2><p data-g="intro"></p>';
+const hero=document.createElement('div'); hero.className='arrival'; hero.innerHTML='<span class="arrival-mark" aria-hidden="true">✳︎</span><p class="eyebrow" data-g="eyebrow"></p><h2 data-g="title"></h2><p data-g="intro"></p>';
 today.insertBefore(hero,today.children[1]);
 hero.after(checkCard);
 const needs=document.createElement('div'); needs.className='block'; needs.innerHTML='<div class="q" data-g="need"></div><div id="needs" class="chips"></div>';
@@ -99,7 +99,7 @@ renderProgress=function(){
  const n=lastDays(7).filter(k=>S.days[k]?.checkin).length;
  const count=document.createElement('p'); count.className='recap-title'; count.textContent=n?g('visits')(n):g('noVisits');
  const days=document.createElement('div'); days.className='gentle-days';
- lastDays(7).forEach(k=>{const d=S.days[k], el=document.createElement('div'); const mark=document.createElement('span'); mark.textContent=d?.checkin?(MOODS[d.mood]||'✳'):'·';
+ lastDays(7).forEach(k=>{const d=S.days[k], el=document.createElement('div'); const mark=document.createElement('span'); mark.textContent=d?.checkin?(MOODS[d.mood]||'✳︎'):'·';
   const date=fromKey(k).toLocaleDateString(LOC(),{weekday:'short',month:'short',day:'numeric'}); mark.setAttribute('aria-label',date+': '+(d?.checkin?g('moods')[Number(d.mood)-1]:g('missing'))); const label=document.createElement('small'); label.textContent=fromKey(k).toLocaleDateString(LOC(),{weekday:'short'}); el.append(mark,label); days.append(el);});
  const foot=document.createElement('p'); foot.className='hint'; foot.textContent=g('missing'); card.append(h,p,count,days,foot); section.append(card);
 };

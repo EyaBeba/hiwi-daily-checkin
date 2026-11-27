@@ -155,3 +155,6 @@ body[data-tod=off]{background:radial-gradient(ellipse at 85% 0%,#ffd9e4,transpar
 .mgweeks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.mgweek{background:var(--rose-soft);border-radius:14px;padding:10px 12px}
 .mgweek small{display:block;font-size:11px;color:var(--soft)}.mgweek b{font-size:15px}.mgtrend{font-size:14px;margin-top:10px}
 .mgkey{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;color:var(--soft);margin-top:2px}.mgkey i{width:8px;height:8px;border-radius:50%;background:#c94a5a;display:inline-block}
+.brand{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.01em;color:var(--rose);line-height:1.1;margin-bottom:6px}
+.brand span{font-size:16px;opacity:.8}
+.lrow{align-items:center}.lkbtns{display:flex;gap:8px;flex:1 1 230px;min-width:0}.lkbtns .lookadd{flex:1;white-space:nowrap;padding:0 10px}

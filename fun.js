@@ -107,7 +107,7 @@ function applyTimeOfDay(){
  const a = document.querySelector('.arrival'); if(!a || !TOD[p]) return;
  const [eb, h2, intro] = [a.querySelector('.eyebrow'), a.querySelector('h2'), a.querySelector('p:last-child')];
  if(eb) eb.textContent = TOD[p].eyebrow; if(h2) h2.textContent = TOD[p].title; if(intro) intro.textContent = TOD[p].intro;
- const mark = a.querySelector('.arrival-mark'); if(mark) mark.textContent = p==='morning' ? '☀︎' : p==='night' ? '☾' : '✳';
+ const mark = a.querySelector('.arrival-mark'); if(mark) mark.textContent = p==='morning' ? '☀︎' : p==='night' ? '☾' : '✳︎';
 }
 
 /* ---------- daily surprise + this or that (one small card on Today) ---------- */

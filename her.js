@@ -124,7 +124,7 @@ applyTimeOfDay = function(){
  const eb = a.querySelector('.eyebrow'), h2 = a.querySelector('h2'), intro = a.querySelector('h2 + p');
  if(eb) eb.textContent = c.eyebrow; if(h2) h2.textContent = c.title;
  if(intro) intro.textContent = c.intro + (m==='night' && answers().unwind!=null ? ' ' + UNWIND[answers().unwind] : '');
- const mark = a.querySelector('.arrival-mark'); if(mark) mark.textContent = m==='morning' ? '☀︎' : m==='night' ? '☾' : m==='off' ? '✿' : '✳';
+ const mark = a.querySelector('.arrival-mark'); if(mark) mark.textContent = m==='morning' ? '☀︎' : m==='night' ? '☾' : m==='off' ? '✿' : '✳︎';
  // Saturday: one tap to mark it as a day off
  const showChip = VIEW===TODAY && isSat(TODAY);
  offChip.hidden = !showChip;

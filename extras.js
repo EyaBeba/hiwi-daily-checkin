@@ -57,7 +57,7 @@ function renderWelcome(){
  welcome.replaceChildren();
  const box = mk('div','wbox');
  const lb = mk('button','wlang','🌐'); lb.type = 'button'; lb.setAttribute('aria-label','Language'); lb.onclick = () => document.getElementById('langBtn').click();
- box.append(lb, mk('div','wmark','✳'), mk('h2',null,x_('wTitle')), mk('p','wintro',x_('wIntro')));
+ box.append(lb, mk('div','wmark','✳︎'), mk('h2',null,x_('wTitle')), mk('p','wintro',x_('wIntro')));
  const ul = mk('ul'); x_('wPoints').forEach(t=>ul.append(mk('li',null,t))); box.append(ul);
  const go = mk('button','btn',x_('wBtn')); go.type = 'button';
  go.onclick = () => { lsSet('welcomed','1'); welcome.hidden = true; document.body.style.overflow = ''; };
